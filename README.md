@@ -1,16 +1,26 @@
-# React + Vite
+# 🚀 PuConnect | The Cyber-Glow Social Network
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PuConnect is a modern, high-performance social platform built with a **Cyber-Glow** aesthetic. It features real-time messaging, glassmorphism UI, and a powerful admin command center.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Key Features
 
-## React Compiler
+* **⚡ Real-time Messaging:** Instant chat with live unread counts and notifications.
+* **🔮 Cyber-Glow UI:** Premium glassmorphism design with animated aura backgrounds and "Squircle" geometry.
+* **🛡️ Admin Command Center:** High-level oversight for managing users, purging content, and banning violators.
+* **📸 Media Sharing:** Post updates with high-quality image support.
+* **🔒 Secure Auth:** Powered by Supabase for reliable login and data protection.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+* **Frontend:** React.js, Tailwind CSS.
+* **Backend/DB:** Supabase (PostgreSQL).
+* **Icons:** Lucide React / HeroIcons.
+* **Deploy:** Vercel.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Installation & Setup
+
+1. **Clone the repo:**
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/puconnect.git](https://github.com/YOUR_USERNAME/puconnect.git)
